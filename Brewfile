@@ -39,7 +39,8 @@ brew 'yarn'
 
 # Apps
 cask 'bruno'
-cask 'codex-app'
+cask 'chatgpt'
+cask 'codex'
 cask 'dropbox'
 cask 'firefox'
 cask 'google-chrome'
